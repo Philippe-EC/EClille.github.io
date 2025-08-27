@@ -1,0 +1,54 @@
+/* CHARTES DES COULEURS
+La teinte la plus foncée 	:	la première du dégradé? fond externe et le texte du copyrignts
+La teinte mediante 				: deuxieme du dégradé
+La teinte la plus claire	: fond interne
+hover sur objet orangered ou black */
+
+/* ---HOVER LIENS & BOUTONS--- */
+a:hover {
+	color:orangered;
+	/* hover boutons orange foncé  	color:orangered;			*/
+	/* hover boutons noir					  color:black;		*/
+}
+
+#bouton:hover {
+	color:orangered;
+	/* hover boutons orange foncé  	color:orangered;			*/
+	/* hover boutons noir			color:black;				*/
+}
+
+/* ---DÉGRADÉ BOUTONS--- */
+.color {
+	background-image: linear-gradient(to bottom, darkblue 0%, #29abe2 100%);
+	/* THEME VERT			background-image: linear-gradient(to bottom, darkgreen 0%, springgreen 100%);			*/
+	/* THEME VIOLET 	background-image: linear-gradient(to bottom, darkviolet 0%, palevioletred 100%);			*/
+	/* THEME ROUGE 		background-image: linear-gradient(to bottom, red 0%, coral 100%);							*/
+	/* THEME BLEU 		background-image: linear-gradient(to bottom, darkblue 0%, #29abe2 100%);					*/
+}
+
+/* ---TEXTE COPYRIGHTS EN BAS--- */
+.colortxt {
+	color: blue;
+	/* THEME VERT		color: seagreen; 		*/
+	/* THEME VIOLET color: darkviolet; 			*/
+	/* THEME ROUGE 	color: red; 				*/
+	/* THEME BLEU 	color: blue; 				*/
+}	
+
+/* ---FOND INTERNE TESTS--- */
+.bgcolin {
+	background-color: mediumturquoise;
+	/* THEME VERT 	FOND INTERNE 		background-color: palegreen;				*/
+	/* THEME VIOLET FOND INTERNE 		background-color: violet;					*/
+	/* THEME ROUGE 	FOND INTERNE 		background-color: sandybrown;				*/
+	/* THEME BLEU 	FOND INTERNE 		background-color: mediumturquoise;			*/
+}
+
+/* ---FOND EXTERNE TESTS--- */
+.bgcol {
+	background-color: darkblue;	
+	/* THEME VERT 	FOND EXTERNE		background-color: darkgreen;				*/
+	/* THEME VIOLET FOND EXTERNE		background-color: darkviolet;				*/
+	/* THEME ROUGE 	FOND EXTERNE		background-color: red;						*/
+	/* THEME BLEU 	FOND EXTERNE 		background-color: darkblue;					*/
+}	

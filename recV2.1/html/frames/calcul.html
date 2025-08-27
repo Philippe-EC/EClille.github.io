@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<!-- JY.C 22/12/2023 - derniere MAJ 03/01/2024 (Optimiser pour Edge/Windows -->
+<html lang="fr">
+	<head>
+		<title>calcul autonomie</title>
+			<link rel="preconnect" href="https://fonts.googleapis.com">
+			<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+			<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@100;400&family=Roboto:wght@100;400&display=swap" rel="stylesheet">
+			<link rel="stylesheet"						 	href="../../assets/calcul.css">
+			<link rel="stylesheet"						 	href="../../assets/couleurs.css">			
+			<script type="text/javascript" 			src="../../assets/calcul.js"></script>
+	</head>
+	<body class="bodcalc">
+
+		<div class="bordeco-div color">
+			<table class="tabcalc1">
+				<tr>
+					<td>
+						<div class="videocadre"> 
+							<iframe width="350" height="196" class="vid-rond"  src="https://www.youtube.com/embed/iQ7zPWnGCIc" title="20 Minute Timer" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>																																				
+															<!-- bigflo et oli   	https://www.youtube.com/embed/Vq8c8L4MN6o											
+																whitney houston     https://www.youtube.com/embed/xGhpRkLL4mU
+																gossip   			https://www.youtube.com/embed/VT-zQODxM5w
+																nemo     			https://www.youtube.com/embed/MwM7aGMft7Y
+																the cranberries     https://www.youtube.com/embed/DW6TU5xkMfc
+																nirvana    			https://www.youtube.com/embed/Ew28j4IHa1g
+																bruno mars     		https://www.youtube.com/embed/0XT1C-AdlVQ
+																chaka khan     		https://www.youtube.com/embed/FcTYBV24vrQ
+																Stromae				https://www.youtube.com/embed/sx3CQ4ejn-8		
+																ray charles			https://www.youtube.com/embed/w06kg7ogQmg 
+																les capenoules		https://www.youtube.com/embed/k6RgoZhA0z0
+																Nelly Furtado		https://www.youtube.com/embed/iQ7zPWnGCIc																
+																E.S. Posthumus 		https://www.youtube.com/embed/M2S-Eco6G3Q
+											Indochine & Christine on the Queens		https://www.youtube.com/embed/AI25Zakx0Bw
+																zebda 				https://www.youtube.com/embed/88zix0ccZj8
+														-->
+						</div>
+					</td>
+				</tr>
+			</table>
+			<br><br>
+			<table class="tabcalc2">
+				<form name="bdc" action="#" >
+					<tr>
+						<td class="widleft2" colspan="2"><span class="txt1">Durée du test</td>
+						<td class="widleft1"><span class="txt1">% debut</td>
+						<td class="widleft1"><span class="txt1">% fin</td>
+					</tr>			
+					<tr>
+						<td class="widleft2" colspan="2"><input name="tps" id="tps" type="text" class="champ-txt1" size="2" value="20"  /><span class="txt1"> minutes</span></td>
+						<td class="widleft1"><input name="pcd" id="pcd" type="text" size="3" class="champ-txt1" /></td>
+						<td class="widleft1"><input name="pcf" id="pcf" type="text" size="3" class="champ-txt1" /></td>				
+					</tr>	
+					<tr>
+						<td class="widleft2" colspan="2"><input type="button" size="5" value="Calculer" class="bouton1 color" id="bouton" onclick="calculer();"></td>
+						<td class="widleft2" colspan="2"><br><input name="result" id="result" type="text" size="3" class="champ-txt2" /><br><span class="txt0">Heure(s)</span></td>
+					</tr>		
+					<tr>
+						<td class="widleft2" colspan="2">&nbsp;&nbsp;<span class="info"><input type="button" size="5" value=" R-A-Z " class="bouton2 color" id="bouton" onclick="RAZ();"><span>Remettre à zéro</span></span>
+						</td>
+						<td class="widleft1"><input name="teh"  id="teh"  type="text" size="3" class="champ-txt1" /><span class="txt2">Heure(s)</span></td>				
+						<td class="widleft1"><input name="tejm" id="tejm" type="text" size="3" class="champ-txt1" /><span class="txt2">Minute(s)</span></td>				
+					</tr>	
+					<tr>
+						<td class="nodisplay"><input name="tem" id="tem" type="text" size="0" /></td>	
+						<td class="nodisplay"><input name="temtot" id="temtot" type="text" size="0" /></td>
+						<td class="nodisplay"><input name="dfp" id="dfp" type="text" size="0" /></td>	
+						<td>&nbsp;</td>
+
+					</tr>
+				</form>
+			</table>
+		</div>
+	</body>
+</html>
+

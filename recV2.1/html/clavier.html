@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<!-- JY.C 22/08/2025 (Optimiser pour Edge) -->
+<html lang="fr">
+  <head>
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8">
+    <title> Outils | Rec EC</title>
+    <link rel="icon" 	type="image/png" 	href="../images/icone.png">
+		<link rel="preconnect" 							href="https://fonts.googleapis.com">
+		<link rel="preconnect" 							href="https://fonts.gstatic.com" crossorigin>
+		<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@100;400&family=Roboto:wght@100;400&display=swap" rel="stylesheet">
+    <link rel="stylesheet"						 	href="../assets/main.css">
+		<link rel="stylesheet"						 	href="../assets/couleurs.css">	
+		<link rel="stylesheet"						 	href="../assets/clavier.css">
+    <script type="text/javascript" 			src="../assets/date_heure.js"></script>
+	</head>
+	<body class="bodmain bgcol" id="bodmain">
+
+		<script type="text/javascript">
+      function scale075() {
+        document.getElementById("bodmain").style.transform = "scale(0.75)" ;		
+				document.getElementById("parent").style.transform = "translate(-17%,-17%)" ;
+      }
+			 function scale100() {
+        document.getElementById("bodmain").style.transform = "scale(1)" ;		
+				document.getElementById("parent").style.transform = "translate(0%,0%)" ;
+      }
+    </script>
+		
+		<div class="parent bgcolin" id="parent">
+			<!-- logo -->
+			<div class="div1 logo-padd">
+				<div class="logo-cell-div color"> 
+					<img src="../images/clavier2.png" class="logo-img" >
+				</div> 
+			</div>
+			<!-- heure date -->
+			<div class="div2 heure-padd" >
+				<div class="heure-cell-div color">
+					<div id="date_heure"></div>
+					<script type="text/javascript">window.onload = date_heure('date_heure');</script>
+				</div>
+			</div>
+			<!-- navigation haut col 1-->
+			<div class="div3">
+
+			</div>
+			<!-- navigation haut col 2-->
+			<div class="div4">
+				<div class="navig-padd">
+					<div class="navig-cell-l-div color"><img src="../images/zoom-moins.png" class="navig-cell-zoom-img"  onclick="scale075()"><span id="orange">&nbsp;&nbsp;-&nbsp;Zoom&nbsp;écran&nbsp;+&nbsp;</span><img src="../images/zoom-plus.png" class="navig-cell-zoom-img"  onclick="scale100()"></div>
+				</div>
+			</div>
+			<!-- navigation gauche-->
+			<div class="div5 navig-left">
+				<br><br><br><br><br>
+				<div class="navig-cell-r-div color"><a href="clavier.html"><img src="../images/clavier.png" class="navig-cell-img">&nbsp;&nbsp;&nbsp;&nbsp;TEST Clavier</a></div>		
+				<br><br><br>
+				<div class="navig-cell-r-div color"><a href="testmedia.html"><img src="../images/webcam.png" class="navig-cell-img">&nbsp;&nbsp;&nbsp;&nbsp;TEST médias</a></div>		
+				<br><br><br>			
+				<div class="navig-cell-r-div color"><a href="batterie.html"><img src="../images/batterie.png" class="navig-cell-img">&nbsp;&nbsp;&nbsp;&nbsp;TEST Batterie</a></div>
+				<br><br><br><br><br><br><br><br><br><br>
+				
+				<div class="copy colortxt"><i> © Jean-Yves CASTEL<br>2025-TestV2.1</i></div>
+					<br>
+				<div class="copy colortxt"><i> © www.test-clavier.fr</i></div>
+				<br>
+			</div>
+			<!-- frame calcul -->
+			<div class="div6 clavier-padd">
+				<div>
+					<div class="clavier-cell-div">		
+						<iframe src="https://www.test-clavier.fr/" title="frameclavier" name="frameclavier" id="frameclavier" framborder="no" scrolling="no" class="clavier-int-iframe" width="900" height="300"></iframe>						
+					</div>
+					<br><br><br><br>
+					<div class="txtclavier color">
+						Cliquer une fois sur le clavier virtuel pour démarrer le test
+					</div>
+				</div>
+			</div>
+		</div>
+	</body>
+</html>

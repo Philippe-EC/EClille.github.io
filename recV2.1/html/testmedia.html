@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<!-- JY.C 22/08/2025 (Optimiser pour Edge) -->
+<html lang="fr">
+  <head>
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8">
+    <title> Outils | Rec EC</title>
+    <link rel="icon" 	type="image/png" 	href="../images/icone.png">
+		<link rel="preconnect" 							href="https://fonts.googleapis.com">
+		<link rel="preconnect" 							href="https://fonts.gstatic.com" crossorigin>
+		<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@100;400&family=Roboto:wght@100;400&display=swap" rel="stylesheet">
+    <link rel="stylesheet"						 	href="../assets/main.css">
+		<link rel="stylesheet"						 	href="../assets/couleurs.css">	
+		<link rel="stylesheet"						 	href="../assets/testmedia.css">
+    <script type="text/javascript" 			src="../assets/date_heure.js"></script>
+	</head>
+	<body class="bodmain bgcol" id="bodmain">
+
+		<script type="text/javascript">
+      function scale075() {
+        document.getElementById("bodmain").style.transform = "scale(0.75)" ;		
+				document.getElementById("parent").style.transform = "translate(-17%,-17%)" ;
+      }
+			 function scale100() {
+        document.getElementById("bodmain").style.transform = "scale(1)" ;		
+				document.getElementById("parent").style.transform = "translate(0%,0%)" ;
+      }
+    </script>
+		
+			<div class="parent bgcolin" id="parent">
+			<!-- logo -->
+			<div class="div1 logo-padd">
+				<div class="logo-cell-div color"> 
+					<img src="../images/media.png" class="logo-img" >
+				</div> 
+			</div>
+			<!-- heure date -->
+			<div class="div2 heure-padd" >
+				<div class="heure-cell-div color">
+					<div id="date_heure"></div>
+					<script type="text/javascript">window.onload = date_heure('date_heure');</script>
+				</div>
+			</div>
+			<!-- navigation haut col 1-->
+			<div class="div3">
+
+			</div>
+			<!-- navigation haut col 2-->
+			<div class="div4">
+				<div class="navig-padd">
+					<div class="navig-cell-l-div color"><img src="../images/zoom-moins.png" class="navig-cell-zoom-img"  onclick="scale075()"><span id="orange">&nbsp;&nbsp;-&nbsp;Zoom&nbsp;écran&nbsp;+&nbsp;</span><img src="../images/zoom-plus.png" class="navig-cell-zoom-img"  onclick="scale100()"></div>
+				</div>
+			</div>
+			<!-- navigation gauche-->
+			<div class="div5 navig-left">
+				<br><br><br><br><br>
+				<div class="navig-cell-r-div color"><a href="clavier.html"><img src="../images/clavier.png" class="navig-cell-img">&nbsp;&nbsp;&nbsp;&nbsp;TEST Clavier</a></div>		
+				<br><br><br>
+				<div class="navig-cell-r-div color"><a href="testmedia.html"><img src="../images/webcam.png" class="navig-cell-img">&nbsp;&nbsp;&nbsp;&nbsp;TEST médias</a></div>		
+				<br><br><br>			
+				<div class="navig-cell-r-div color"><a href="batterie.html"><img src="../images/batterie.png" class="navig-cell-img">&nbsp;&nbsp;&nbsp;&nbsp;TEST Batterie</a></div>
+					<br><br><br><br><br><br><br><br><br><br>
+				
+				<div class="copy colortxt"><i> © Jean-Yves CASTEL<br>2025-TestV2.1</i></div>
+					<br>
+				<div class="copy colortxt"><i></i></div>
+			</div>
+			<!-- son gauche et droite -->
+			<div class="div6 box-son color">
+				<img src="../images/gauche-droite.png">
+					<audio id="Test_Audio_droite" controls autoplay style="display:none;"><source src="../images/droite.wav" type="audio/wav" /></audio>				
+					<audio id="Test_Audio_gauche" controls autoplay style="display:none;"><source src="../images/gauche.wav" type="audio/wav" /></audio>
+
+				<div class="son-cell-s-div">
+					
+					<span class="info-rgt"><button class="bouton-son color" onclick="gauche()">Son à gauche</button><span><div class="titrefra-ctr">Tester le haut-parleur de gauche</div></span></span>&nbsp;
+					<span class="info-rgt"><button class="bouton-son color" onclick="droite()">Son à droite</button><span><div class="titrefra-ctr">Tester le haut-parleur de droite</div></span></span>
+						<script type="text/javascript" 	src="../assets/son-test.js">		</script>						
+				</div>
+				<br>
+			</div>
+			<!-- vidéo recorder -->
+			<div class="div7">
+				<div class="recorder color">			
+					<div class="display-none" id="vid-recorder">						
+						<video autoplay id="vidBox" class=""> </video>
+						<span class="info-rgt"><button id="video_st" class="bouton-vid-gauche color" onclick="start_video_Recording()"><img class="bouton-son-icone" src="../images/record.png">&nbsp;Enregistrer</button><span><div class="titrefra-ctr">Enregistrer une video avec le son</div></span></span>
+						<span class="info-rgt"><a href="testmedia.html"><button id="" class="bouton-vid-stop color" onclick=""><img class="bouton-son-icone-vid" src="../images/raz.png"></button></a><span><div class="titrefra-ctr">Arrêt/Reset</div></span></span>
+						<span class="info-rgt"><button id="video_en" class="bouton-vid-droit color" disabled onclick="stop_Recording(this, document.getElementById('video_st'))"><img class="bouton-son-icone" src="../images/play.png">&nbsp;Lecture&nbsp;&nbsp;&nbsp;</button><span><div class="titrefra-ctr">Lire la vidéo avec le son</div></span></span>				
+							<script type="text/javascript" 	src="../assets/record.js"></script>		
+					</div>
+				</div>
+			</div>
+			<!-- test son visuel -->
+			<div class="div8 micro-padd">	
+				<div  class="micro-cell-s-div color"><main></main>
+					<span class="info-rgt"><img class="quest-img" src="../images/question.png"><span><div class="titrefra-ctr">Lancer le test micro "silencieux" avec le bouton. (Donner l'autorisation "micro" au navigateur). Le micro fonctionne si la formes d'onde s'active. Sinon, retester le avec une autre application.</div></span></span>&nbsp;
+					<button class="bouton-son color" onclick="init()"><img class="bouton-son-icone" src="../images/micro.png">Test micro&nbsp;&nbsp;</button>
+					<span class="info-rgt"><a href="testmedia.html"><img class="stp-img" src="../images/stop.png" /></a><span><div class="titrefra-ctr">Arrêter tous les tests</div></span></span>&nbsp;
+					<script type="text/javascript" src="../assets/micro-test.js"></script>	
+				</div>
+			</div>				
+
+		</div>
+	</body>
+</html

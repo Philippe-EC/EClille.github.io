@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<!-- JY.C 22/12/2023 - derniere MAJ 03/01/2024 (Optimiser pour Edge/Windows -->
+<html lang="fr">
+	<head>
+		<title>calcul autonomie</title>
+			<link rel="preconnect" href="https://fonts.googleapis.com">
+			<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+			<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@100;400&family=Roboto:wght@100;400&display=swap" rel="stylesheet">
+			<link rel="stylesheet"						 	href="../../assets/calcul.css">
+			<link rel="stylesheet"						 	href="../../assets/couleurs.css">	
+			<script type="text/javascript" 			src="../../assets/calcul.js"></script>
+	</head>
+	<body class="bodcalc">
+
+		<div class="bordeco-div color">
+			<table class="tabcalc1">
+				<tr>
+					<td>
+						<div class="videocadre"> 
+							<iframe width="350" height="196" class="vid-rond" src="https://www.youtube.com/embed/C-DnyLNs4Uc" title="rebours 30mns" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>	
+						</div>
+					</td>
+				</tr>
+			</table>
+			<br><br>
+			<table class="tabcalc2">
+				<form name="bdc" action="#" >
+					<tr>
+						<td class="widleft2" colspan="2"><span class="txt1">Durée du test</td>
+						<td class="widleft1"><span class="txt1">% debut</td>
+						<td class="widleft1"><span class="txt1">% fin</td>
+					</tr>			
+					<tr>
+						<td class="widleft2" colspan="2"><input name="tps" id="tps" type="text" class="champ-txtred" size="2" value="30"  /><span class="txt1"> minutes</span></td>
+						<td class="widleft1"><input name="pcd" id="pcd" type="text" size="3" class="champ-txt1" /></td>
+						<td class="widleft1"><input name="pcf" id="pcf" type="text" size="3" class="champ-txt1" /></td>				
+					</tr>	
+					<tr>
+						<td class="widleft2" colspan="2"><input type="button" size="5" value="Calculer" class="bouton1 color" onclick="calculer();"></td>
+						<td class="widleft2" colspan="2"><br><input name="result" id="result" type="text" size="3" class="champ-txt2" /><br><span class="txt0">Heure(s)</span></td>
+					</tr>		
+					<tr>
+						<td class="widleft2" colspan="2">&nbsp;&nbsp;<input type="button" size="5" value=" R-A-Z " class="bouton2 color" onclick="RAZ();">
+						</td>
+						<td class="widleft1"><input name="teh"  id="teh"  type="text" size="3" class="champ-txt1" /><span class="txt2">Heure(s)</span></td>				
+						<td class="widleft1"><input name="tejm" id="tejm" type="text" size="3" class="champ-txt1" /><span class="txt2">Minute(s)</span></td>				
+					</tr>	
+					<tr>
+						<td class="nodisplay"><input name="tem" id="tem" type="text" size="0" /></td>	
+						<td class="nodisplay"><input name="temtot" id="temtot" type="text" size="0" /></td>
+						<td class="nodisplay"><input name="dfp" id="dfp" type="text" size="0" /></td>	
+						<td>&nbsp;</td>
+
+					</tr>
+				</form>
+			</table>
+		</div>
+	</body>
+</html>
+
